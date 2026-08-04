@@ -75,7 +75,7 @@ const Comments = ({ helmetTitle }) => {
                                     color="black"
                                     sx={{ textAlign: "center" }}
                                 >
-                                    نظرات دانشجویان 
+                                    نظرات 
                                 </Typography>
                             }
                             sx={{ p: 3 }}

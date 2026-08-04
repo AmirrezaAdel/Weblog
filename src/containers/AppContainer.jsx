@@ -71,7 +71,7 @@ function AppContainer() {
                             <Resume helmetTitle="وب سایت شخصی | رزومه من" />
                         </Page>
                         <Page pageNumber={pageNumber} index={3}>
-                            <Comments helmetTitle="وب سایت شخصی | نظرات " />
+                            <Comments helmetTitle= "وب سایت شخصی | نظرات " />
                         </Page>
                         <Page pageNumber={pageNumber} index={4}>
                             <Contact helmetTitle="وب سایت شخصی | ارتباط با من" />
