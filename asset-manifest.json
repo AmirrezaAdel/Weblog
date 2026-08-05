@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/Weblog/static/css/main.f410411a.css",
+    "main.js": "/Weblog/static/js/main.670af8bd.js",
+    "static/media/bg02.jpeg": "/Weblog/static/media/bg02.fed56c625266d3687ee6.jpeg",
+    "static/media/Avatar.png": "/Weblog/static/media/Avatar.dd400c7209bab4dfd083.png",
+    "static/media/Avatar02.png": "/Weblog/static/media/Avatar02.d1048a09bcb58c09e438.png",
+    "static/media/map.svg": "/Weblog/static/media/map.0d7639e83802dec1e21368a6a2e777bb.svg",
+    "static/media/user.png": "/Weblog/static/media/user.e5117e8e0cea57c9a92f.png",
+    "static/media/react-original.svg": "/Weblog/static/media/react-original.4e0c97009b885bfa75c5412262a46f5f.svg",
+    "static/media/slick.svg": "/Weblog/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/Weblog/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/Weblog/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/nodejs-original.svg": "/Weblog/static/media/nodejs-original.10c9e2aa0ca7edf36fceae25fec038a1.svg",
+    "static/media/slick.woff": "/Weblog/static/media/slick.295183786cd8a1389865.woff",
+    "static/media/javascript-original.svg": "/Weblog/static/media/javascript-original.4c1b5332c1b1057928f6f06cf972c91c.svg",
+    "static/media/css3-original.svg": "/Weblog/static/media/css3-original.39769a8bd378bf410d6b381a8d88fa35.svg",
+    "static/media/git-original.svg": "/Weblog/static/media/git-original.c08353563539c6459b353f29d8dd7bf2.svg",
+    "index.html": "/Weblog/index.html",
+    "static/media/html5-original.svg": "/Weblog/static/media/html5-original.8664168d5bc90b1a24396f85aadbf623.svg",
+    "main.f410411a.css.map": "/Weblog/static/css/main.f410411a.css.map",
+    "main.670af8bd.js.map": "/Weblog/static/js/main.670af8bd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f410411a.css",
+    "static/js/main.670af8bd.js"
+  ]
+}
