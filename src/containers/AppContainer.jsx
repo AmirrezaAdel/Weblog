@@ -62,7 +62,7 @@ function AppContainer() {
                         onChangeIndex={handlePageNumber}
                     >
                         <Page pageNumber={pageNumber} index={0}>
-                            <Home helmetTitle="وب سایت شخصی یونس قربانی" />
+                            <Home helmetTitle="وب سایت شخصی امیررضا عادل فر" />
                         </Page>
                         <Page pageNumber={pageNumber} index={1}>
                             <About helmetTitle="وب سایت شخصی | درباره من" />
